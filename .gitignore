@@ -17,3 +17,6 @@ darwin-games.json
 tycho-games.json
 chris-library.html
 chris-library_files/
+
+# Local curation working list (full family libraries) — never publish
+EXCLUDED.md
