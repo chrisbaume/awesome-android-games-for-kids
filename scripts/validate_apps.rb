@@ -73,8 +73,8 @@ Dir.glob(File.join(APPS_DIR, "*.md")).sort.each do |path|
   # Ads policy: ad-free, or ads removable via an in-app purchase.
   # Paid apps that show ads are never listed.
   if doc["ads"] == true
-    if doc["pricing"].to_s != "in-app-purchase"
-      errors << "#{rel}: `ads: true` is only allowed when `pricing: in-app-purchase` (paying removes the ads)"
+    if doc["pricing"].to_s == "paid"
+      errors << "#{rel}: paid apps that show ads are never listed (`ads: true` with `pricing: paid`)"
     end
     unless doc["price_note"].to_s.downcase.include?("ads")
       errors << "#{rel}: `price_note` must explain the ads (e.g. 'In-app purchases remove ads') when `ads: true`"

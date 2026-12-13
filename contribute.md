@@ -35,7 +35,7 @@ bundle exec jekyll serve   # http://localhost:4000
 | `price_note` | — | Optional detail, e.g. `£2.99 one-off` or `£4.99/month after free trial`. Prices change; keep it vague if unsure. |
 | `icon` | ✅* | Local file you have downloaded to `assets/icons/<name>.jpg`. Never use a remote Play CDN URL — they rate-limit visitors with HTTP 429 errors. *May be omitted if you don't have one — a fallback tile is shown. |
 | `developer` | — | Who makes it. |
-| `ads` | ✅ | `false` = ad-free. `true` only if an in-app purchase removes the ads (then `pricing` must be `in-app-purchase` and `price_note` must say so, e.g. “In-app purchases remove ads”). Paid apps that show ads are never listed. |
+| `ads` | ✅ | `false` = ad-free. `true` if the free version shows ads that a paid premium/subscription upgrade removes — `price_note` must explain this (e.g. “In-app purchases remove ads”, “Super subscription removes ads”). Paid apps that show ads are never listed. |
 | `play_store_url` | ✅* | Full Play Store link so visitors can get the app, e.g. `https://play.google.com/store/apps/details?id=com.example.app`. *Or give `package_id` instead and the link is built for you. |
 | `package_id` | — | Android package name (e.g. `com.example.app`); alternative to `play_store_url`. |
 | `tags` | — | Free-form keywords for search (e.g. `dinosaurs, phonics`). |

@@ -21,8 +21,8 @@ pricing: free
 # those URLs return HTTP 429 errors):
 icon: /assets/icons/example-app-name.jpg
 
-# Ads policy: false = ad-free. true = has ads, but an in-app purchase removes
-# them (then pricing must be in-app-purchase and price_note must say so).
+# Ads policy: false = ad-free. true = the free version has ads, but paying
+# for the premium/subscription upgrade removes them (price_note must say so).
 # Paid apps that show ads are never listed.
 ads: false
 
