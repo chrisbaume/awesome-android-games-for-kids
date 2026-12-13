@@ -1,0 +1,74 @@
+---
+layout: default
+title: Awesome Android Games for Kids
+permalink: /
+description: Browse hand-picked Android games and apps for kids. Filter by category, age group and price, and read short reviews from families.
+---
+
+<section class="hero">
+  <h1>Great Android games &amp; apps for kids</h1>
+  <p>{{ site.description }}</p>
+  <p class="muted">Every app here is <strong>ad-free</strong> — or its ads can be removed with an in-app purchase (badged “Ads removable”). We never list paid apps that show ads. Each entry has a short description and plain-language notes: no star ratings, no sponsored placements.</p>
+</section>
+
+<section class="controls" aria-label="Filter and sort apps">
+  <div class="control">
+    <label for="q">Search</label>
+    <input id="q" type="search" placeholder="Title, keyword, developer…" autocomplete="off">
+  </div>
+  <div class="control">
+    <label for="category">Category</label>
+    <select id="category">
+      <option value="">All categories</option>
+      {% for c in site.data.taxonomies.categories %}
+      <option value="{{ c.label | slugify }}">{{ c.label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="control">
+    <label for="age">Age group</label>
+    <select id="age">
+      <option value="">Any age</option>
+      {% for a in site.data.taxonomies.age_groups %}
+      <option value="{{ a.slug }}">{{ a.label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="control">
+    <label for="pricing">Price</label>
+    <select id="pricing">
+      <option value="">Any price</option>
+      {% for p in site.data.taxonomies.pricing %}
+      <option value="{{ p.slug }}">{{ p.label }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="control">
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="featured">Featured</option>
+      <option value="title-asc">Title A–Z</option>
+      <option value="title-desc">Title Z–A</option>
+      <option value="newest">Newest first</option>
+      <option value="youngest">Youngest age first</option>
+      <option value="price">Free first</option>
+    </select>
+  </div>
+  <div class="control control-button">
+    <button id="clear" type="button">Clear filters</button>
+  </div>
+  <p id="result-count" class="result-count" aria-live="polite"></p>
+</section>
+
+<section id="app-grid" class="app-grid" aria-label="Apps">
+{% for app in site.apps %}
+  {% include app-card.html app=app %}
+{% endfor %}
+</section>
+
+<p id="empty-state" class="empty-state" hidden>
+  No apps match those filters yet. Try widening the age group or clearing the search.
+</p>
+<noscript><p class="muted">Tip: filtering needs JavaScript, but you can browse every app above — or use your browser's find-in-page.</p></noscript>
+
+<script src="{{ '/assets/js/filter.js' | relative_url }}" defer></script>

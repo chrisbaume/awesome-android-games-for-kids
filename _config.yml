@@ -1,0 +1,37 @@
+title: Awesome Android Games for Kids
+description: >-
+  A hand-picked, parent-reviewed catalogue of Android games and apps that are
+  great for kids — short honest reviews, no star ratings.
+url: ""
+baseurl: ""
+
+collections:
+  apps:
+    output: true
+    permalink: /apps/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: apps
+    values:
+      layout: app
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .github
+  - scripts
+  - README.md
+  - CONTRIBUTING.md
+  - app-template.md
+  # Local source exports used to build the real data later — never published.
+  - darwin-games.json
+  - tycho-games.json
+  - chris-library.html
+  - chris-library_files
+
+keep_files:
+  - .git

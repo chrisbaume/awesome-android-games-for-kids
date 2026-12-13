@@ -1,0 +1,38 @@
+{% assign app = include.app %}
+{% assign age_min = 99 %}
+{% for slug in app.age_groups %}
+  {% for a in site.data.taxonomies.age_groups %}
+    {% if a.slug == slug and a.min < age_min %}{% assign age_min = a.min %}{% endif %}
+  {% endfor %}
+{% endfor %}
+{% if age_min == 99 %}{% assign age_min = 99 %}{% endif %}
+<article class="app-card"
+  data-title="{{ app.title | downcase | escape }}"
+  data-date="{{ app.listed_on | default: '1900-01-01' }}"
+  data-age-min="{{ age_min }}"
+  data-pricing="{{ app.pricing }}"
+  data-featured="{% if app.featured %}1{% else %}0{% endif %}"
+  data-categories="{% for c in app.categories %}{{ c | slugify }}{% unless forloop.last %},{% endunless %}{% endfor %}"
+  data-age-groups="{{ app.age_groups | join: ',' }}"
+  data-search="{{ app.title | append: ' ' | append: app.description | append: ' ' | append: app.developer | append: ' ' | append: app.categories | append: ' ' | append: app.tags | downcase | escape }}">
+  <div class="app-card-head">
+    <a class="app-card-icon-link" href="{{ app.url | relative_url }}" aria-label="{{ app.title }}">
+      {% include app-icon.html app=app class="app-icon app-icon-small" %}
+    </a>
+    <h3><a href="{{ app.url | relative_url }}">{{ app.title }}</a></h3>
+  </div>
+  <p class="app-desc">{{ app.description }}</p>
+  <ul class="badges" aria-label="Details">
+    <li class="badge">{% include pricing-label.html slug=app.pricing %}</li>
+    <li class="badge">{% include age-labels.html groups=app.age_groups %}</li>
+    {% if app.ads == false %}<li class="badge badge-ads">No ads</li>{% elsif app.ads == true %}<li class="badge badge-ads-removable">Ads removable</li>{% endif %}
+    {% for c in app.categories limit: 2 %}<li class="badge badge-soft">{{ c }}</li>{% endfor %}
+  </ul>
+  {% if app.reviews and app.reviews.size > 0 %}
+    {% assign first = app.reviews.first %}
+    <blockquote class="app-review">
+      <p>“{% if first.text %}{{ first.text }}{% else %}{{ first }}{% endif %}”</p>
+      {% if first.author %}<cite>— {{ first.author }}</cite>{% endif %}
+    </blockquote>
+  {% endif %}
+</article>

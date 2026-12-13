@@ -1,0 +1,51 @@
+---
+layout: default
+---
+{% capture play_url_raw %}{% include play-url.html app=page %}{% endcapture %}
+{% assign play_url = play_url_raw | strip %}
+<article class="app-detail">
+  <p class="crumb"><a href="{{ '/' | relative_url }}">← All apps</a></p>
+  <header class="app-detail-head">
+    {% include app-icon.html app=page class="app-icon app-icon-large" %}
+    <div>
+      <h1>{{ page.title }}</h1>
+      <p class="app-tagline">{{ page.description }}</p>
+      {% if page.developer %}<p class="muted">by {{ page.developer }}</p>{% endif %}
+      <ul class="badges">
+        <li class="badge">{% include pricing-label.html slug=page.pricing %}{% if page.price_note %} · {{ page.price_note }}{% endif %}</li>
+        <li class="badge">{% include age-labels.html groups=page.age_groups %}</li>
+        {% if page.ads == false %}<li class="badge badge-ads">No ads</li>{% elsif page.ads == true %}<li class="badge badge-ads-removable">Ads removable</li>{% endif %}
+        {% for c in page.categories %}<li class="badge badge-soft">{{ c }}</li>{% endfor %}
+      </ul>
+      {% if play_url != "" %}
+        <p><a class="button" href="{{ play_url }}" rel="noopener">Get it on Google Play</a></p>
+      {% endif %}
+    </div>
+  </header>
+
+  <section class="app-body">
+    {{ content }}
+  </section>
+
+  {% if page.reviews and page.reviews.size > 0 %}
+  <section class="reviews" aria-labelledby="reviews-heading">
+    <h2 id="reviews-heading">What families say</h2>
+    <ul class="review-list">
+      {% for r in page.reviews %}
+      <li>
+        <blockquote>
+          <p>“{% if r.text %}{{ r.text }}{% else %}{{ r }}{% endif %}”</p>
+          {% if r.author %}<cite>— {{ r.author }}</cite>{% endif %}
+        </blockquote>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <footer class="app-detail-foot">
+    {% if page.package_id %}<p class="muted">Android package: <code>{{ page.package_id }}</code></p>{% endif %}
+    {% if page.tags and page.tags.size > 0 %}<p class="muted">Tags: {{ page.tags | join: ", " }}</p>{% endif %}
+    <p class="muted"><a href="{{ '/contribute/' | relative_url }}">Spot a mistake? Suggest an edit.</a></p>
+  </footer>
+</article>

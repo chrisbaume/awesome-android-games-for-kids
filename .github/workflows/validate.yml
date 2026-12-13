@@ -1,0 +1,23 @@
+name: Validate app data
+on:
+  pull_request:
+    paths:
+      - "_apps/**"
+      - "_data/**"
+      - "scripts/validate_apps.rb"
+      - ".github/workflows/**"
+  push:
+    paths:
+      - "_apps/**"
+      - "_data/**"
+      - "scripts/validate_apps.rb"
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Validate app files
+        run: ruby scripts/validate_apps.rb

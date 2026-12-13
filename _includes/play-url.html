@@ -1,0 +1,1 @@
+{% if include.app.play_store_url %}{{ include.app.play_store_url }}{% elsif include.app.play_url %}{{ include.app.play_url }}{% elsif include.app.package_id %}https://play.google.com/store/apps/details?id={{ include.app.package_id }}{% endif %}

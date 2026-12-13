@@ -1,0 +1,1 @@
+{% for slug in include.groups %}{% assign label = slug %}{% for a in site.data.taxonomies.age_groups %}{% if a.slug == slug %}{% assign label = a.label %}{% endif %}{% endfor %}{{ label }}{% unless forloop.last %}, {% endunless %}{% endfor %}

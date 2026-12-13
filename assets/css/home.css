@@ -1,0 +1,20 @@
+.hero{padding:2rem 0 .5rem}
+.hero h1{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:.2rem 0 .6rem}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:1rem 0 .75rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:end;border-bottom:1px solid var(--line)}
+.control{display:flex;flex-direction:column;gap:.25rem}
+.control label{font-weight:700;font-size:.85rem}
+.control input,.control select{font:inherit;padding:.5rem .65rem;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);min-height:42px}
+.control input[type="search"]{min-width:min(240px,70vw)}
+.control-button button{font:inherit;font-weight:600;padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;min-height:42px}
+.result-count{width:100%;margin:.35rem 0 0;color:var(--muted)}
+.app-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.9rem;padding:1.1rem 0 1.6rem}
+.app-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.app-card-head{display:flex;align-items:center;gap:.7rem}
+.app-card-icon-link{display:block;flex:none}
+.app-card-head h3{margin:0;font-size:1rem;line-height:1.25}
+.app-card-head h3 a{color:var(--ink);text-decoration:none}
+.app-card-head h3 a:hover{text-decoration:underline}
+.app-desc{margin:.55rem 0 .2rem;font-size:.92rem}
+.app-review{box-shadow:none;margin-top:auto;font-size:.85rem;padding:.65rem .85rem}
+.app-review p{margin:0}
+.empty-state{padding:2rem 0;text-align:center;color:var(--muted)}

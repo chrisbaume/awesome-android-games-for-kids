@@ -1,0 +1,3 @@
+{% assign pricing_label = include.slug %}
+{% for p in site.data.taxonomies.pricing %}{% if p.slug == include.slug %}{% assign pricing_label = p.label %}{% endif %}{% endfor %}
+{{ pricing_label }}

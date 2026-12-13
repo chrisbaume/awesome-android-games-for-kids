@@ -1,0 +1,41 @@
+# Controlled vocabularies — the single source of truth.
+#
+# The listing page builds its filters from this file, and
+# scripts/validate_apps.rb rejects any app that uses a value not listed
+# here. To add a category / age group / pricing type, add it here first,
+# then use it in app files.
+
+categories:
+  - label: Educational
+  - label: Racing
+  - label: Puzzle
+  - label: Creative & Art
+  - label: Music
+  - label: Story & Reading
+  - label: Building & Sandbox
+  - label: Adventure
+  - label: Arcade
+  - label: Nature & Animals
+
+# slug is what app files store in `age_groups`; label is shown on the site.
+age_groups:
+  - slug: "2-4"
+    label: Ages 2–4
+    min: 2
+  - slug: "5-7"
+    label: Ages 5–7
+    min: 5
+  - slug: "8-12"
+    label: Ages 8–12
+    min: 8
+
+# slug is what app files store in `pricing`.
+pricing:
+  - slug: free
+    label: Free
+  - slug: in-app-purchase
+    label: In-app purchase
+  - slug: paid
+    label: Paid
+  - slug: subscription
+    label: Subscription

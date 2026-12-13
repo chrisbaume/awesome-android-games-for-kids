@@ -1,0 +1,9 @@
+{% comment %}Usage: {% include app-icon.html app=app_or_page class="..." %} — falls back to an initial tile.{% endcomment %}
+{% assign app = include.app %}
+{% if app.icon contains "://" %}
+  <img class="{{ include.class | default: 'app-icon' }}" src="{{ app.icon }}" alt="" width="96" height="96" loading="lazy">
+{% elsif app.icon %}
+  <img class="{{ include.class | default: 'app-icon' }}" src="{{ app.icon | relative_url }}" alt="" width="96" height="96" loading="lazy">
+{% else %}
+  <span class="{{ include.class | default: 'app-icon' }} app-icon-fallback" aria-hidden="true">{{ app.title | slice: 0 | upcase }}</span>
+{% endif %}
