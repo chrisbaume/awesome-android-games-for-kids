@@ -3,7 +3,7 @@ title: "Viridi"
 description: "Grow a little potted plant, watch it change with the seasons, and visit it each day."
 categories: ["Nature & Animals"]
 age_groups: ["5-7", "8-12"]
-pricing: in-app-purchase
+pricing: free
 ads: false
 price_note: "Optional in-app purchases"
 icon: "/assets/icons/viridi.jpg"

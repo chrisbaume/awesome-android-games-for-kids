@@ -3,7 +3,7 @@ title: "Infinite Painter"
 description: "A natural-feeling painting app with realistic brushes, layers and blending."
 categories: ["Creative & Art"]
 age_groups: ["5-7", "8-12"]
-pricing: in-app-purchase
+pricing: free
 ads: false
 price_note: "Optional in-app purchases unlock brushes and features"
 icon: "/assets/icons/infinite-painter.jpg"

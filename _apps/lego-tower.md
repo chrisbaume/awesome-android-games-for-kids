@@ -3,7 +3,7 @@ title: "LEGO® Tower"
 description: "Build and manage a tower of LEGO businesses, residents and friends, brick by brick."
 categories: ["Building & Sandbox"]
 age_groups: ["5-7", "8-12"]
-pricing: in-app-purchase
+pricing: free
 ads: false
 price_note: "Optional in-app purchases"
 icon: "/assets/icons/lego-tower.jpg"

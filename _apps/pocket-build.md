@@ -3,7 +3,7 @@ title: "Pocket Build"
 description: "Build anything you like, block by block, in this open-ended voxel sandbox."
 categories: ["Building & Sandbox"]
 age_groups: ["5-7", "8-12"]
-pricing: in-app-purchase
+pricing: free
 ads: false
 price_note: "Optional in-app purchases unlock the full game"
 icon: "/assets/icons/pocket-build.jpg"
