@@ -2,7 +2,7 @@
 title: "Teach Your Monster to Read"
 description: "The award-winning phonics adventure that takes children from first letters to reading whole books."
 categories: ["Educational", "Story & Reading"]
-age_groups: ["5-7"]
+age_groups: ["2-4", "5-7"]
 pricing: paid
 ads: false
 price_note: "£8.99 one-off"
