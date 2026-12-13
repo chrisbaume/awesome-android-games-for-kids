@@ -18,3 +18,23 @@
 .app-review{box-shadow:none;margin-top:auto;font-size:.85rem;padding:.65rem .85rem}
 .app-review p{margin:0}
 .empty-state{padding:2rem 0;text-align:center;color:var(--muted)}
+
+/* Mobile: the sticky bar wraps to several rows and would sit pinned over
+   ~half a phone screen while scrolling. Instead, lay the controls out as a
+   compact two-column grid that scrolls away with the page, and tighten the
+   hero and grid above/around them. */
+@media (max-width: 640px){
+  .hero{padding:1.1rem 0 .2rem}
+  .hero h1{font-size:1.55rem;margin-bottom:.4rem}
+  .hero p{margin:.4rem 0;font-size:.95rem}
+  .controls{position:static;display:grid;grid-template-columns:1fr 1fr;gap:.5rem .7rem;padding:.8rem 0 .6rem}
+  .control{gap:.15rem;min-width:0}
+  .control label{font-size:.75rem}
+  .control input,.control select{min-height:38px;padding:.35rem .5rem;width:100%}
+  .control:first-child{grid-column:1/-1}
+  .control input[type="search"]{min-width:0}
+  .control-button{align-self:end}
+  .control-button button{min-height:38px;padding:.35rem .7rem}
+  .result-count{width:auto;margin:0;align-self:center;font-size:.85rem}
+  .app-grid{padding:.9rem 0 1.4rem;gap:.7rem}
+}

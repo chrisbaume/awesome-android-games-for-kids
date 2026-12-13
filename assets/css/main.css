@@ -40,3 +40,10 @@ code{background:var(--soft);padding:.1rem .35rem;border-radius:6px}
 table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:.45rem .6rem;text-align:left;vertical-align:top}
 .badge-ads-removable{background:#fdf0d5;color:#7a5410;border-color:#ecd9a8}
 @media (prefers-color-scheme: dark){.badge-ads-removable{background:#3a3320;color:#f0d48a;border-color:#5c4f22}.badge-ads{background:#1d3325;color:#9fd8b4;border-color:#2c4d38}}
+
+/* Slightly tighter header on small screens */
+@media (max-width: 640px){
+  .site-header .wrap{padding-top:.6rem;padding-bottom:.6rem}
+  .site-title{font-size:1.02rem}
+  .site-nav a{margin-left:.8rem;font-size:.92rem}
+}
