@@ -8,6 +8,7 @@ ads: false
 icon: "/assets/icons/merlin-bird-id.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.labs.merlinbirdid.app"
 package_id: "com.labs.merlinbirdid.app"
+featured: true
 ---
 
 Merlin, from Cornell Lab of Ornithology, names the bird in your photo or birdsong and shows you where and when it is usually seen. Made for birdwatching families.

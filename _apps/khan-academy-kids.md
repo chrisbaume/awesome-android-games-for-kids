@@ -8,7 +8,6 @@ ads: false
 icon: "/assets/icons/khan-academy-kids.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=org.khankids.android"
 package_id: "org.khankids.android"
-featured: true
 ---
 
 Khan Academy Kids (from the non-profit Khan Academy) offers a personalised library of activities, books and games covering early maths, phonics, reading and social skills. It is completely free, with no ads and no in-app purchases.

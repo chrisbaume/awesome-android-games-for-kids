@@ -8,7 +8,6 @@ ads: false
 icon: "/assets/icons/cbeebies-storytime.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=air.uk.co.bbc.cbeebiesstorytime"
 package_id: "air.uk.co.bbc.cbeebiesstorytime"
-featured: true
 ---
 
 Short illustrated stories that read themselves aloud while highlighting each word, so pre-readers can follow along. A calm, ad-free way to enjoy bedtime stories on a screen.
