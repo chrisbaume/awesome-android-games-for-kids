@@ -9,6 +9,10 @@ price_note: "Premium membership optional"
 icon: "/assets/icons/chess-for-kids.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.chesskid"
 package_id: "com.chesskid"
+reviews:
+  - type: kid
+    text: "A great way to learn chess, with an easy first robot to practise against, lots of cute bots and pets, and timed games against other kids."
+    author: "Kid, age 8"
 ---
 
 From how the pieces move to tactics and full games, Chess for Kids (by ChessKid) is a safe, moderated way for children to learn and play chess online.

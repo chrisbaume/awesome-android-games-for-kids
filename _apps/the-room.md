@@ -9,6 +9,10 @@ price_note: "£0.99 one-off"
 icon: "/assets/icons/the-room.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.FireproofStudios.TheRoom"
 package_id: "com.FireproofStudios.TheRoom"
+reviews:
+  - type: kid
+    text: "Opening one safe leads to another in this tricky, clever puzzle game — brilliant if you're five or older, but younger children may find it hard."
+    author: "Kid, age 8"
 ---
 
 A tactile 3D puzzle box game: every mechanism you touch moves, clicks and reveals something new. Atmospheric rather than scary, and deeply satisfying to solve.

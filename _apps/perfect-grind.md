@@ -9,6 +9,10 @@ price_note: "Premium in-app purchase removes ads"
 icon: "/assets/icons/perfect-grind.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.noodlecake.perfectgrind"
 package_id: "com.noodlecake.perfectgrind"
+reviews:
+  - type: kid
+    text: "Experimenting to learn new tricks gets more and more fun, and with Premium you can build your own skate park, which I absolutely love."
+    author: "Kid, age 8"
 ---
 
 Tilt and tap your way through simple but satisfying skate levels. The free version shows ads; the premium upgrade removes them.
