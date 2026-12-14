@@ -34,9 +34,9 @@ pricing:
   - slug: free
     label: Free
   - slug: in-app-purchase
-    label: In-app purchase
+    label: Paid (in-app)
   - slug: paid
-    label: Paid
+    label: Paid (upfront)
   - slug: subscription
     label: Subscription
   - slug: netflix
