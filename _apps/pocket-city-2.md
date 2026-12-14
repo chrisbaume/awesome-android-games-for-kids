@@ -11,6 +11,9 @@ play_store_url: "https://play.google.com/store/apps/details?id=com.codebrewgames
 package_id: "com.codebrewgames.pocketcity2"
 featured: true
 reviews:
+  - type: parent
+    text: "Sim City meets GTA, for kids. What's not to love?"
+    author: "Chris"
   - type: kid
     text: "A city-building game with over 100 buildings to place — go freeform in sandbox mode, or try normal or survival mode for more of a challenge."
     author: "Kid, age 8"

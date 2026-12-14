@@ -11,8 +11,11 @@ play_store_url: "https://play.google.com/store/apps/details?id=com.PotiPoti.IsTh
 package_id: "com.PotiPoti.IsThisSeatTaken"
 featured: true
 reviews:
+  - type: parent
+    text: "Beautifully simple but challenging game, very well executed. Worth the high price tag."
+    author: "Chris"
   - type: kid
-    text: "Working out exactly where everyone should sit is tricky, incredibly fun and a bit frustrating for perfectionists — but it's amazing."
+    text: "Working out exactly where everyone should sit is tricky, incredibly fun and a bit frustrating for perfectionists like me — but it's amazing."
     author: "Kid, age 8"
 ---
 

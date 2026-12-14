@@ -10,6 +10,10 @@ icon: "/assets/icons/toem.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.snapbreak.toem"
 package_id: "com.snapbreak.toem"
 featured: true
+reviews:
+  - type: parent
+    text: "Very cute and unique adventure game where you solve challenges using photography. Worth the money."
+    author: "Chris"
 ---
 
 Wander a black-and-white world with your camera, chatting to villagers, looking after a friendly dog, and snapping the photos people ask for. Delightful, gentle and very funny.

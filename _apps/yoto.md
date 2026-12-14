@@ -9,6 +9,10 @@ price_note: "Needs a Yoto player or Yoto Club"
 icon: "/assets/icons/yoto.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.yotoplay.yoto"
 package_id: "com.yotoplay.yoto"
+reviews:
+  - type: parent
+    text: "Must-have if you're a Yoto customer, but gives them access to kid-friendly radio/podcasts even if you're not."
+    author: "Chris"
 ---
 
 Yoto cards play stories and music without a screen. This app controls the player, manages cards and the Yoto Radio, and sets bedtime routines.

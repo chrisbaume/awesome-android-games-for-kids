@@ -9,6 +9,10 @@ price_note: "Optional in-app purchases"
 icon: "/assets/icons/oby-adventure.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.obysfarm.adventure"
 package_id: "com.obysfarm.adventure"
+reviews:
+  - type: parent
+    text: "Fun platforming game for younger kids. You buy a set of levels at a time, and they're good value."
+    author: "Chris"
 ---
 
 Run, jump and explore with Oby and friends, completing gentle quests and mini-challenges. Bright, forgiving platforming aimed squarely at children.

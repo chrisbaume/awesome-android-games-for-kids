@@ -10,6 +10,10 @@ icon: "/assets/icons/perfect-grind.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.noodlecake.perfectgrind"
 package_id: "com.noodlecake.perfectgrind"
 reviews:
+reviews:
+  - type: parent
+    text: "Tony Hawk Pro Skater for younger kids, but you can also design your own skateparks."
+    author: "Chris"
   - type: kid
     text: "Experimenting to learn new tricks gets more and more fun, and with Premium you can build your own skate park, which I absolutely love."
     author: "Kid, age 8"

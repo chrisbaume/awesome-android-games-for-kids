@@ -10,6 +10,9 @@ icon: "/assets/icons/the-room.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.FireproofStudios.TheRoom"
 package_id: "com.FireproofStudios.TheRoom"
 reviews:
+  - type: parent
+    text: "Escape room style puzzle game to work on together."
+    author: "Chris"
   - type: kid
     text: "Opening one safe leads to another in this tricky, clever puzzle game — brilliant if you're five or older, but younger children may find it hard."
     author: "Kid, age 8"
