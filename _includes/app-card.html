@@ -29,27 +29,6 @@
     {% for c in app.categories limit: 2 %}<li class="badge badge-soft">{{ c }}</li>{% endfor %}
   </ul>
   {% if app.reviews and app.reviews.size > 0 %}
-    {% assign first_parent = nil %}{% assign first_kid = nil %}
-    {% for r in app.reviews %}
-      {% if r.type == "kid" %}
-        {% unless first_kid %}{% assign first_kid = r %}{% endunless %}
-      {% elsif first_parent == nil %}
-        {% assign first_parent = r %}
-      {% endif %}
-    {% endfor %}
-    {% if first_parent %}
-    <blockquote class="app-review">
-      <span class="review-type">👪 Parent</span>
-      <p>“{% if first_parent.text %}{{ first_parent.text }}{% else %}{{ first_parent }}{% endif %}”</p>
-      {% if first_parent.author %}<cite>— {{ first_parent.author }}</cite>{% endif %}
-    </blockquote>
-    {% endif %}
-    {% if first_kid %}
-    <blockquote class="app-review">
-      <span class="review-type">🧒 Kid</span>
-      <p>“{% if first_kid.text %}{{ first_kid.text }}{% else %}{{ first_kid }}{% endif %}”</p>
-      {% if first_kid.author %}<cite>— {{ first_kid.author }}</cite>{% endif %}
-    </blockquote>
-    {% endif %}
+    <p class="app-review-count">💬 {{ app.reviews.size }} {% if app.reviews.size == 1 %}review{% else %}reviews{% endif %}</p>
   {% endif %}
 </article>

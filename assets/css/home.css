@@ -15,8 +15,7 @@
 .app-card-head h3 a{color:var(--ink);text-decoration:none}
 .app-card-head h3 a:hover{text-decoration:underline}
 .app-desc{margin:.55rem 0 .2rem;font-size:.92rem}
-.app-review{box-shadow:none;margin-top:auto;font-size:.85rem;padding:.65rem .85rem}
-.app-review p{margin:0}
+.app-review-count{margin:auto 0 0;padding-top:.5rem;font-size:.85rem;color:var(--muted)}
 .empty-state{padding:2rem 0;text-align:center;color:var(--muted)}
 
 /* Mobile: the sticky bar wraps to several rows and would sit pinned over

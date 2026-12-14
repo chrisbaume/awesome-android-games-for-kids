@@ -36,8 +36,8 @@ tags:
   - example keyword
 
 # Short reviews in plain words — no star ratings.
-# Two types: parent and kid. On the home page only the FIRST review of
-# each type is shown; all of them appear on the app's own page.
+# Two types: parent and kid. The home page shows only how many reviews
+# there are; all of them appear, grouped by type, on the app's own page.
 # Delete this block if you have none yet.
 reviews:
   - type: parent

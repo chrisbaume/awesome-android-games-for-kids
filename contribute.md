@@ -39,7 +39,7 @@ bundle exec jekyll serve   # http://localhost:4000
 | `play_store_url` | ✅* | Full Play Store link so visitors can get the app, e.g. `https://play.google.com/store/apps/details?id=com.example.app`. *Or give `package_id` instead and the link is built for you. |
 | `package_id` | — | Android package name (e.g. `com.example.app`); alternative to `play_store_url`. |
 | `tags` | — | Free-form keywords for search (e.g. `dinosaurs, phonics`). |
-| `reviews` | — | Short plain-language reviews in two types: `type: parent` and `type: kid`, **no star ratings**. On the home page only the first review of each type is shown; the app's page shows all of them, grouped and badged (👪 Parent / 🧒 Kid). Each entry needs `type` and `text`, and should have an `author` (e.g. “Parent of a 6-year-old”, “Kid, age 8”). Keep them to a sentence or two and paraphrase rather than copying Play Store reviews wholesale. |
+| `reviews` | — | Short plain-language reviews in two types: `type: parent` and `type: kid`, **no star ratings**. The home page shows only the total number of reviews; the app's page shows all of them, grouped and badged (👪 Parent / 🧒 Kid). Each entry needs `type` and `text`, and should have an `author` (e.g. “Parent of a 6-year-old”, “Kid, age 8”). Keep them to a sentence or two and paraphrase rather than copying Play Store reviews wholesale. |
 | `featured` | — | `true` to surface in the default sort. Maintainers only, please. |
 | `listed_on` | — | `YYYY-MM-DD`. Maintainers set this when merging. |
 
