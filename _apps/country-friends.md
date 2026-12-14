@@ -1,11 +1,10 @@
 ---
 title: "Country Friends"
 description: "A gentle countryside adventure made for younger players."
-categories: ["Netflix Games", "Adventure", "Nature & Animals"]
+categories: ["Adventure", "Nature & Animals"]
 age_groups: ["5-7", "8-12"]
-pricing: subscription
+pricing: netflix
 ads: false
-price_note: "Requires a Netflix subscription"
 icon: "/assets/icons/country-friends.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.netflix.NGP.CountryFriends"
 package_id: "com.netflix.NGP.CountryFriends"

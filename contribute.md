@@ -31,7 +31,7 @@ bundle exec jekyll serve   # http://localhost:4000
 | `description` | ✅ | One or two sentences. What it is and why kids like it. |
 | `categories` | ✅ | One or more from the list in `_data/taxonomies.yml` (e.g. `Educational`, `Racing`). |
 | `age_groups` | ✅ | One or more of `2-4`, `5-7`, `8-12`. Pick every band it suits. |
-| `pricing` | ✅ | One of `free`, `in-app-purchase`, `paid`, `subscription`. |
+| `pricing` | ✅ | One of `free`, `in-app-purchase`, `paid`, `subscription`, `netflix` (a Netflix Games edition — needs a Netflix subscription). |
 | `price_note` | — | Optional detail, e.g. `£2.99 one-off` or `£4.99/month after free trial`. Prices change; keep it vague if unsure. |
 | `icon` | ✅* | Local file you have downloaded to `assets/icons/<name>.jpg`. Never use a remote Play CDN URL — they rate-limit visitors with HTTP 429 errors. *May be omitted if you don't have one — a fallback tile is shown. |
 | `developer` | — | Who makes it. |

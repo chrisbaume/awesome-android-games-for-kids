@@ -13,7 +13,7 @@
     count: document.getElementById("result-count"),
     empty: document.getElementById("empty-state")
   };
-  var priceRank = { free: 0, 'in-app-purchase': 1, paid: 2, subscription: 3 };
+  var priceRank = { free: 0, 'in-app-purchase': 1, paid: 2, subscription: 3, netflix: 3 };
 
   function has(list, value) { return ("," + list + ",").indexOf("," + value + ",") !== -1; }
 

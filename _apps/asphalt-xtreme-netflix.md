@@ -1,11 +1,10 @@
 ---
 title: "Asphalt Xtreme"
 description: "Off-road arcade racing: jump, drift and nitro-boost over muddy tracks and ramps."
-categories: ["Netflix Games", "Racing"]
+categories: ["Racing"]
 age_groups: ["8-12"]
-pricing: subscription
+pricing: netflix
 ads: false
-price_note: "Requires a Netflix subscription"
 icon: "/assets/icons/asphalt-xtreme-netflix.jpg"
 play_store_url: "https://play.google.com/store/apps/details?id=com.netflix.NGP.AsphaltXtreme"
 package_id: "com.netflix.NGP.AsphaltXtreme"

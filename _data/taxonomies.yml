@@ -16,7 +16,6 @@ categories:
   - label: Adventure
   - label: Arcade
   - label: Nature & Animals
-  - label: Netflix Games
 
 # slug is what app files store in `age_groups`; label is shown on the site.
 age_groups:
@@ -40,3 +39,5 @@ pricing:
     label: Paid
   - slug: subscription
     label: Subscription
+  - slug: netflix
+    label: Netflix subscription

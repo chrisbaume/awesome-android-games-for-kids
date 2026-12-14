@@ -12,7 +12,8 @@ categories:
 # One or more of: 2-4, 5-7, 8-12
 age_groups:
   - "5-7"
-# One of: free, in-app-purchase, paid, subscription
+# One of: free, in-app-purchase, paid, subscription, netflix
+# (netflix = a Netflix Games edition; needs a Netflix subscription)
 pricing: free
 # Optional, e.g. "£2.99 one-off" — delete if unsure:
 # price_note: ""
