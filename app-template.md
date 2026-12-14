@@ -36,11 +36,18 @@ tags:
   - example keyword
 
 # Short reviews in plain words — no star ratings.
+# Two types: parent and kid. On the home page only the FIRST review of
+# each type is shown; all of them appear on the app's own page.
 # Delete this block if you have none yet.
 reviews:
-  - text: One sentence about what your child enjoyed.
+  - type: parent
+    text: One sentence about what you/your child enjoyed.
     author: Your name or "Parent of a 6-year-old"
-  - text: Anything to watch out for, e.g. purchases to disable or scary bits.
+  - type: kid
+    text: What your child said about it, in their words.
+    author: "Kid, age 7"
+  - type: parent
+    text: Anything to watch out for, e.g. purchases to disable or scary bits.
     author: Another parent
 ---
 

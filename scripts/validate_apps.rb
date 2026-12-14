@@ -115,8 +115,13 @@ Dir.glob(File.join(APPS_DIR, "*.md")).sort.each do |path|
       reviews.each_with_index do |r, i|
         if r.is_a?(Hash)
           errors << "#{rel}: reviews[#{i}] needs a `text` field" if r["text"].to_s.strip.empty?
-        elsif !r.is_a?(String) || r.strip.empty?
-          errors << "#{rel}: reviews[#{i}] must be text or a {text:, author:} mapping"
+          unless %w[parent kid].include?(r["type"].to_s)
+            errors << "#{rel}: reviews[#{i}] must have `type: parent` or `type: kid` (got #{r['type'].inspect})"
+          end
+        elsif r.is_a?(String) && !r.strip.empty?
+          warnings << "#{rel}: reviews[#{i}] is untyped plain text (treated as a parent review) — prefer {type: parent, text: ...}"
+        else
+          errors << "#{rel}: reviews[#{i}] must be a {type:, text:, author:} mapping"
         end
       end
     end

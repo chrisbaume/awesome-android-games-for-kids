@@ -28,18 +28,34 @@ layout: default
   </section>
 
   {% if page.reviews and page.reviews.size > 0 %}
+  {% assign has_parent = false %}{% assign has_kid = false %}
+  {% for r in page.reviews %}{% if r.type == "kid" %}{% assign has_kid = true %}{% else %}{% assign has_parent = true %}{% endif %}{% endfor %}
   <section class="reviews" aria-labelledby="reviews-heading">
     <h2 id="reviews-heading">What families say</h2>
+    {% if has_parent %}
+    <h3>👪 From parents</h3>
     <ul class="review-list">
-      {% for r in page.reviews %}
-      <li>
-        <blockquote>
-          <p>“{% if r.text %}{{ r.text }}{% else %}{{ r }}{% endif %}”</p>
-          {% if r.author %}<cite>— {{ r.author }}</cite>{% endif %}
-        </blockquote>
-      </li>
-      {% endfor %}
+      {% for r in page.reviews %}{% if r.type != "kid" %}
+      <li><blockquote>
+        <span class="review-type">👪 Parent</span>
+        <p>“{% if r.text %}{{ r.text }}{% else %}{{ r }}{% endif %}”</p>
+        {% if r.author %}<cite>— {{ r.author }}</cite>{% endif %}
+      </blockquote></li>
+      {% endif %}{% endfor %}
     </ul>
+    {% endif %}
+    {% if has_kid %}
+    <h3>🧒 From kids</h3>
+    <ul class="review-list">
+      {% for r in page.reviews %}{% if r.type == "kid" %}
+      <li><blockquote>
+        <span class="review-type">🧒 Kid</span>
+        <p>“{% if r.text %}{{ r.text }}{% else %}{{ r }}{% endif %}”</p>
+        {% if r.author %}<cite>— {{ r.author }}</cite>{% endif %}
+      </blockquote></li>
+      {% endif %}{% endfor %}
+    </ul>
+    {% endif %}
   </section>
   {% endif %}
 
