@@ -1,7 +1,7 @@
 ---
 title: "Cut the Rope Daily"
 description: "Daily physics puzzles: snip ropes to drop candy into Om Nom's mouth."
-categories: ["Puzzle"]
+categories: ["Netflix Games", "Puzzle"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

@@ -1,7 +1,7 @@
 ---
 title: "Toca Boca Jr Kitchen NETFLIX"
 description: "Cook whatever you like in a wild kitchen — there's no recipe you can get wrong."
-categories: ["Creative & Art"]
+categories: ["Netflix Games", "Creative & Art"]
 age_groups: ["2-4", "5-7"]
 pricing: subscription
 ads: false
@@ -11,7 +11,7 @@ play_store_url: "https://play.google.com/store/apps/details?id=com.netflix.NGP.t
 package_id: "com.netflix.NGP.tocakitchen2"
 reviews:
   - type: kid
-    text: "Making smoothies and oven experiments is great fun and the characters are hilarious, though it can get a bit boring after a while because the ingredients run out."
+    text: "Making smoothies and oven experiments is great fun and the characters are hilarious, though it can get a bit boring after a while."
     author: "Kid, age 8"
 ---
 

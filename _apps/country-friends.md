@@ -1,7 +1,7 @@
 ---
 title: "Country Friends"
 description: "A gentle countryside adventure made for younger players."
-categories: ["Adventure", "Nature & Animals"]
+categories: ["Netflix Games", "Adventure", "Nature & Animals"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

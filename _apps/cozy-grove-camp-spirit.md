@@ -1,7 +1,7 @@
 ---
 title: "Cozy Grove: Camp Spirit"
 description: "Be a Scout Spirit helping friendly ghost bears on a haunted island campsite."
-categories: ["Adventure"]
+categories: ["Netflix Games", "Adventure"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

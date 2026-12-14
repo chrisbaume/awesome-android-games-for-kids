@@ -1,7 +1,7 @@
 ---
 title: "Nailed It! Baking Bash"
 description: "Chaotic baking mini-games inspired by the Nailed It! show — messy is funny here."
-categories: ["Creative & Art", "Arcade"]
+categories: ["Netflix Games", "Creative & Art", "Arcade"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

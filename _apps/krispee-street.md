@@ -1,7 +1,7 @@
 ---
 title: "Krispee Street"
 description: "A giant, busy cartoon street packed with hundreds of hidden things to find."
-categories: ["Puzzle", "Adventure"]
+categories: ["Netflix Games", "Puzzle", "Adventure"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

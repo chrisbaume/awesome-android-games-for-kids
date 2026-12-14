@@ -1,7 +1,7 @@
 ---
 title: "World of Goo Remastered"
 description: "Build wobbly towers of goo balls to reach the pipe — physics fun from the indie classic."
-categories: ["Puzzle", "Building & Sandbox"]
+categories: ["Netflix Games", "Puzzle", "Building & Sandbox"]
 age_groups: ["8-12"]
 pricing: subscription
 ads: false

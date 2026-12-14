@@ -1,7 +1,7 @@
 ---
 title: "Sonic Mania Plus - NETFLIX"
 description: "Classic-style Sonic the Hedgehog platforming: spin, jump and sprint through Green Hill and beyond."
-categories: ["Arcade", "Adventure"]
+categories: ["Netflix Games", "Arcade", "Adventure"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

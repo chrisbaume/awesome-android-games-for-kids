@@ -1,7 +1,7 @@
 ---
 title: "Lucky Luna"
 description: "A cute platform adventure inside a mysterious temple."
-categories: ["Adventure", "Arcade"]
+categories: ["Netflix Games", "Adventure", "Arcade"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

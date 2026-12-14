@@ -1,7 +1,7 @@
 ---
 title: "Asphalt Xtreme"
 description: "Off-road arcade racing: jump, drift and nitro-boost over muddy tracks and ramps."
-categories: ["Racing"]
+categories: ["Netflix Games", "Racing"]
 age_groups: ["8-12"]
 pricing: subscription
 ads: false

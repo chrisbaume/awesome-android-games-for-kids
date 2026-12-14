@@ -1,7 +1,7 @@
 ---
 title: "Storyteller"
 description: "A clever puzzle about stories: arrange comic panels so the tale ends the way each level demands."
-categories: ["Puzzle", "Story & Reading"]
+categories: ["Netflix Games", "Puzzle", "Story & Reading"]
 age_groups: ["8-12"]
 pricing: subscription
 ads: false

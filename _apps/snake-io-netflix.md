@@ -1,7 +1,7 @@
 ---
 title: "Snake.io NETFLIX"
 description: "Grow your snake by eating glowing orbs, and don't bump into anyone bigger."
-categories: ["Arcade"]
+categories: ["Netflix Games", "Arcade"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

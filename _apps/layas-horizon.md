@@ -1,7 +1,7 @@
 ---
 title: "Laya's Horizon"
 description: "Glide through mountains in a wingsuit, following ribbons of light."
-categories: ["Adventure"]
+categories: ["Netflix Games", "Adventure"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false

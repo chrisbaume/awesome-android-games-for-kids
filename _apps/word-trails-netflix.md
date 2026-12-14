@@ -1,7 +1,7 @@
 ---
 title: "Word Trails NETFLIX"
 description: "A relaxing word puzzle: connect letters to find hidden words in each scene."
-categories: ["Puzzle", "Educational"]
+categories: ["Netflix Games", "Puzzle", "Educational"]
 age_groups: ["8-12"]
 pricing: subscription
 ads: false

@@ -1,7 +1,7 @@
 ---
 title: "Toca Boca Hair Salon 4 NETFLIX"
 description: "Cut, colour, braid and style hair for a whole cast of characters — then add accessories."
-categories: ["Creative & Art"]
+categories: ["Netflix Games", "Creative & Art"]
 age_groups: ["5-7", "8-12"]
 pricing: subscription
 ads: false
